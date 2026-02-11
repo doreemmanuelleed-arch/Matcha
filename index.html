@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matcha Japonés Auténtico | Barcelona</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center bg-cover bg-center"
+style="background-image: url('https://img.freepik.com/free-photo/vertical-shot-green-matcha-tea-white-table_181624-735.jpg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 text-center px-6 max-w-4xl text-white">
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+      El matcha japonés que<br>
+      tu cafetería puede defender con orgullo
+    </h1>
+
+    <p class="text-lg md:text-xl text-gray-200 mb-8">
+      Directo de origen. Seleccionado para latte. Sin marketing vacío.
+    </p>
+
+    <a href="#contacto"
+      class="bg-green-500 hover:bg-green-600 transition px-8 py-4 rounded-xl font-semibold text-lg shadow-lg">
+      Solicitar información
+    </a>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-6">
+        El mercado está saturado de matcha... pero no de buen matcha.
+      </h2>
+
+      <ul class="space-y-4 text-lg text-gray-700">
+        <li>❌ “Grado ceremonial” usado como marketing</li>
+        <li>❌ Matcha que desaparece en la leche</li>
+        <li>❌ Clientes que cuestionan el precio</li>
+        <li>❌ Proveedores sin trazabilidad real</li>
+      </ul>
+    </div>
+
+    <img src="https://img.freepik.com/free-photo/high-angle-matcha-tea-powder_23-2150163588.jpg"
+         class="rounded-2xl shadow-xl">
+  </div>
+</section>
+
+<!-- SOLUCIÓN -->
+<section class="bg-gray-50 py-20 px-6">
+  <div class="max-w-6xl mx-auto text-center">
+
+    <h2 class="text-3xl font-bold mb-6">
+      Nuestra propuesta
+    </h2>
+
+    <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-12">
+      Trabajamos directamente con productores en Japón para ofrecer matcha
+      seleccionado específicamente para cafeterías y espacios wellness
+      que buscan calidad, coherencia y consistencia.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <img src="https://img.freepik.com/premium-photo/girl-stirs-matcha-green-tea-bamboo-whisk-process-making-tea-close-up_122799-427.jpg"
+             class="rounded-xl mb-4">
+        <h3 class="font-semibold text-xl mb-3">Origen auténtico</h3>
+        <p>Trazabilidad real desde el campo japonés hasta tu negocio.</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <img src="https://img.freepik.com/free-photo/green-tea-latte-with-milk-white-cup-with-green-leaves-wooden-spoon_181624-673.jpg"
+             class="rounded-xl mb-4">
+        <h3 class="font-semibold text-xl mb-3">Pensado para latte</h3>
+        <p>Perfil diseñado para destacar con leche, no para perderse en ella.</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <img src="https://img.freepik.com/free-photo/person-having-cup-matcha-tea_23-2150215059.jpg"
+             class="rounded-xl mb-4">
+        <h3 class="font-semibold text-xl mb-3">Educación incluida</h3>
+        <p>Guía simple para que tu equipo siempre prepare un matcha consistente.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="bg-green-600 py-20 px-6 text-white">
+  <div class="max-w-3xl mx-auto">
+
+    <h2 class="text-3xl font-bold text-center mb-6">
+      Hablemos de tu cafetería
+    </h2>
+
+    <p class="text-center mb-10 text-green-100">
+      Cuéntanos qué tipo de negocio tienes y evaluamos si encaja.
+    </p>
+
+    <form action="https://formspree.io/f/xeelelgg"
+          method="POST"
+          class="grid gap-6">
+
+      <input type="text" name="nombre" placeholder="Nombre completo"
+             required class="p-4 rounded-xl text-gray-800">
+
+      <input type="email" name="email" placeholder="Email profesional"
+             required class="p-4 rounded-xl text-gray-800">
+
+      <input type="text" name="negocio" placeholder="Nombre del negocio"
+             class="p-4 rounded-xl text-gray-800">
+
+      <input type="text" name="ciudad" placeholder="Ciudad"
+             class="p-4 rounded-xl text-gray-800">
+
+      <textarea name="mensaje" rows="4"
+                placeholder="¿Qué tipo de matcha utilizas actualmente?"
+                class="p-4 rounded-xl text-gray-800"></textarea>
+
+      <button type="submit"
+              class="bg-black hover:bg-gray-900 transition py-4 rounded-xl font-semibold">
+        Enviar solicitud
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<footer class="py-8 text-center text-sm text-gray-500">
+  © 2026 Matcha Japonés · Barcelona
+</footer>
+
+</body>
+</html>
